@@ -1,0 +1,11 @@
+Dataset,Model,Source_Table,Approach,Fold,Global_time_s,Local_time_s
+CTU-13,Dense,Table 19,Central,Fold 1,1214.329,
+CTU-13,Dense,Table 19,Central,Fold 2,1236.656,
+CTU-13,Dense,Table 19,Central,Fold 3,1258.982,
+CTU-13,Dense,Table 19,Central,Fold 4,1281.308,
+CTU-13,Dense,Table 19,Central,Fold 5,1303.635,
+CTU-13,Dense,Table 19,Global,Fold 1,3510.939,
+CTU-13,Dense,Table 19,Global,Fold 2,3569.505,
+CTU-13,Dense,Table 19,Global,Fold 3,3628.071,
+CTU-13,Dense,Table 19,Global,Fold 4,3686.637,
+CTU-13,Dense,Table 19,Global,Fold 5,3745.203,

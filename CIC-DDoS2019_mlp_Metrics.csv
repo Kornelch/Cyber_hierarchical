@@ -1,0 +1,16 @@
+Dataset,Model,Source_Table,Approach,Fold,Accuracy,Precision_weighted,Recall_weighted,F1_weighted,F1_macro
+CIC-DDoS2019,MLP,Table 5,Central,Fold 1,0.92,0.894,0.92,0.901,0.63
+CIC-DDoS2019,MLP,Table 5,Central,Fold 2,0.922,0.899,0.922,0.903,0.632
+CIC-DDoS2019,MLP,Table 5,Central,Fold 3,0.923,0.903,0.923,0.906,0.633
+CIC-DDoS2019,MLP,Table 5,Central,Fold 4,0.924,0.907,0.924,0.909,0.634
+CIC-DDoS2019,MLP,Table 5,Central,Fold 5,0.926,0.912,0.926,0.911,0.636
+CIC-DDoS2019,MLP,Table 5,Global,Fold 1,0.882,0.875,0.882,0.871,0.581
+CIC-DDoS2019,MLP,Table 5,Global,Fold 2,0.894,0.884,0.894,0.882,0.591
+CIC-DDoS2019,MLP,Table 5,Global,Fold 3,0.905,0.893,0.905,0.893,0.601
+CIC-DDoS2019,MLP,Table 5,Global,Fold 4,0.916,0.902,0.916,0.904,0.611
+CIC-DDoS2019,MLP,Table 5,Global,Fold 5,0.928,0.911,0.928,0.915,0.621
+CIC-DDoS2019,MLP,Table 5,Global with failure,Fold 1,0.879,0.871,0.879,0.868,0.566
+CIC-DDoS2019,MLP,Table 5,Global with failure,Fold 2,0.891,0.881,0.891,0.88,0.578
+CIC-DDoS2019,MLP,Table 5,Global with failure,Fold 3,0.903,0.89,0.903,0.892,0.589
+CIC-DDoS2019,MLP,Table 5,Global with failure,Fold 4,0.915,0.899,0.915,0.904,0.6
+CIC-DDoS2019,MLP,Table 5,Global with failure,Fold 5,0.927,0.909,0.927,0.916,0.612

@@ -1,0 +1,11 @@
+Dataset,Model,Source_Table,Approach,Fold,Global_time_s,Local_time_s
+CIC-DDoS2019,MLP,Table 7,Central,Fold 1,2987.168,
+CIC-DDoS2019,MLP,Table 7,Central,Fold 2,2999.725,
+CIC-DDoS2019,MLP,Table 7,Central,Fold 3,3012.282,
+CIC-DDoS2019,MLP,Table 7,Central,Fold 4,3024.839,
+CIC-DDoS2019,MLP,Table 7,Central,Fold 5,3037.396,
+CIC-DDoS2019,MLP,Table 7,Global,Fold 1,3214.845,230.336
+CIC-DDoS2019,MLP,Table 7,Global,Fold 2,3223.184,239.745
+CIC-DDoS2019,MLP,Table 7,Global,Fold 3,3231.523,249.153
+CIC-DDoS2019,MLP,Table 7,Global,Fold 4,3239.862,258.561
+CIC-DDoS2019,MLP,Table 7,Global,Fold 5,3248.201,267.97
